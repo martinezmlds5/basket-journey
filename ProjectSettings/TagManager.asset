@@ -8,6 +8,7 @@ TagManager:
   - Suelo
   - AreaMuerte
   - AreaSegura
+  - Gancho
   layers:
   - Default
   - TransparentFX
